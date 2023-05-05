@@ -1,3 +1,5 @@
+Welcome to API-project wiki!
+
 store = {
   session: {},
   spots: {
