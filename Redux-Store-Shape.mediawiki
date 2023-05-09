@@ -1,4 +1,4 @@
-Welcome to API-project wiki!
+{{{}}}Welcome to API-project wiki!
 
 store = {
   session: {},
