@@ -1,22 +1,25 @@
 {{{}}}Welcome to API-project wiki!
 
   store = {
-      session: {},
+      session: {
+          user: {userData}
+      },
       spots: {
           allSpots: {
               [spotId]: {spotData},
           },
           singleSpot: {
-              spotData,
-              SpotImages: [imagesData],
               Owner: {ownerData},
-            },
+              SpotImages: [imagesData],
+              spotData,
           },
+      },
       reviews: {
           spot: {
               [reviewId]: {
-                  reviewData,
+                  ReviewImages: [],
                   User: {userData},
+                  reviewData,
               },
           },
           user: {},
